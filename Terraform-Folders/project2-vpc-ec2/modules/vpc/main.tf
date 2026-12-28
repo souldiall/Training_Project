@@ -1,4 +1,4 @@
-# To create thevpc
+# To create the vpc
 resource "aws_vpc" "vpc-custom" {
     cidr_block = var.vpc_cidr
     tags = {
